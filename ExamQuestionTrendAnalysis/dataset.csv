@@ -1,0 +1,53 @@
+Module,Topic,Marks,Repeated,Frequent,Difficulty,Important
+Introduction to AI,History of AI,5,No,Yes,Easy,Yes
+Introduction to AI,AI Applications,10,Yes,Yes,Medium,Yes
+Introduction to AI,AI vs ML vs DL,5,No,Yes,Easy,Yes
+Intelligent Agents,Agent Architecture,10,Yes,Yes,Medium,Yes
+Intelligent Agents,PEAS Framework,5,No,Yes,Easy,Yes
+Intelligent Agents,Types of Agents,5,Yes,No,Medium,No
+Find-S Algorithm,Find-S Algorithm,10,Yes,Yes,Medium,Yes
+Find-S Algorithm,Generalization-Specialization,5,Yes,Yes,Hard,Yes
+Find-S Algorithm,Hypothesis Space,10,No,Yes,Hard,Yes
+Candidate Elimination,Candidate Elimination,10,Yes,Yes,Hard,Yes
+Candidate Elimination,Version Space,5,No,Yes,Medium,Yes
+Decision Trees,Entropy,10,Yes,Yes,Hard,Yes
+Decision Trees,Information Gain,10,Yes,Yes,Hard,Yes
+Decision Trees,ID3 Algorithm,5,No,Yes,Medium,Yes
+KNN,KNN Classification,10,Yes,Yes,Medium,Yes
+KNN,KNN Distance Measures,5,No,Yes,Medium,No
+Neural Networks,Perceptron,5,Yes,No,Medium,No
+Neural Networks,Backpropagation,10,Yes,Yes,Hard,Yes
+Neural Networks,Activation Functions,5,No,Yes,Medium,Yes
+Bayesian Learning,Bayesian Theorem,10,Yes,Yes,Hard,Yes
+Bayesian Learning,Naive Bayes,5,No,Yes,Medium,Yes
+Bayesian Learning,Posterior Probability,5,No,No,Hard,No
+Reinforcement Learning,Learning Agents,10,Yes,Yes,Hard,Yes
+Reinforcement Learning,State Space Search,5,No,Yes,Medium,No
+Reinforcement Learning,A* Algorithm,10,Yes,No,Hard,Yes
+Reinforcement Learning,Reward Function,5,No,Yes,Medium,Yes
+NLP,NLP Applications,10,Yes,Yes,Medium,Yes
+NLP,Text Preprocessing,5,No,No,Easy,No
+NLP,Language Models,5,No,Yes,Hard,Yes
+Clustering,Clustering Types,10,Yes,Yes,Medium,Yes
+Clustering,K-Means Algorithm,5,No,Yes,Medium,Yes
+Clustering,Hierarchical Clustering,5,No,No,Hard,No
+Decision Trees,Pruning Techniques,10,No,Yes,Hard,Yes
+KNN,KNN with Weighted Voting,5,No,Yes,Hard,No
+Neural Networks,Neural Network Training,10,Yes,Yes,Hard,Yes
+Bayesian Learning,Bayes Classifier,5,No,Yes,Medium,Yes
+Introduction to AI,Problem Solving Agents,5,No,Yes,Medium,Yes
+Intelligent Agents,Environment Types,5,No,No,Easy,No
+Find-S Algorithm,Hypothesis Space Search,5,No,No,Hard,No
+Candidate Elimination,General Hypotheses,5,No,Yes,Medium,Yes
+Decision Trees,Decision Boundary,5,No,Yes,Medium,No
+Reinforcement Learning,Exploration vs Exploitation,5,No,Yes,Hard,Yes
+NLP,Named Entity Recognition,10,Yes,Yes,Medium,Yes
+Clustering,DBSCAN,10,Yes,No,Hard,Yes
+Neural Networks,Gradient Descent,5,No,Yes,Medium,Yes
+KNN,KNN Limitations,5,No,No,Hard,No
+Bayesian Learning,Bayesian Networks,10,No,Yes,Hard,Yes
+Intro to AI,Search Strategies,10,Yes,Yes,Hard,Yes
+Clustering,Silhouette Score,5,No,No,Medium,No
+NLP,Word Embeddings,10,No,Yes,Hard,Yes
+Reinforcement Learning,Policy Evaluation,5,No,No,Hard,No
+Candidate Elimination,Specific vs General,10,Yes,Yes,Medium,Yes
